@@ -6,6 +6,10 @@
 
 **Продакшен:** https://fluffy-sprite-ebeee0.netlify.app
 
+## Скриншот
+
+<img src="images/screenshot.png" alt="Скриншот лендинга «СпецТех Челябинск»" width="320">
+
 ---
 
 ## Название
